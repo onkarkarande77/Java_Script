@@ -6,7 +6,7 @@ A collection of JavaScript practice programs, mini projects, and concept-based e
 
 This repository contains:
 
-* Core JavaScript practice programs
+* Core JavaScript practice programs 
 * DOM manipulation examples
 * Event handling examples
 * Small frontend projects
